@@ -59,7 +59,8 @@ Actively seeking entry-level software engineering opportunities.
 ## 📫 Contact
 
 - LinkedIn: https://linkedin.com/in/kalagotla_beebi  
-- Email: beebibeebi950@gmail.com  
+- Email: beebibeebi950@gmail.com
+- Portifilo: https://beebi-portfolio.vercel.app/
 
 ---
 
